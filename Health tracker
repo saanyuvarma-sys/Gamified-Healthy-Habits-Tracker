@@ -1,0 +1,163 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+// Show list of challenges for user to choose
+void showChallengesList() {
+    printf("\nChoose your mini challenge for today:\n");
+    printf("1. Drink 1 extra glass of water 💧\n");
+    printf("2. Do 5 squats before opening Instagram 🏋️‍♀️\n");
+    printf("3. Take a 1-minute meditation break 🧘‍♀️\n");
+    printf("4. Walk to the kitchen before grabbing a snack 🚶‍♀️\n");
+    printf("5. Go for a 5-minute walk 🚶‍♀️\n");
+    printf("6. Smile at yourself in the mirror 😄\n");
+    printf("7. Stretch your arms for 2 minutes 💪\n");
+}
+
+// Timer function for mini challenge
+int miniChallengeTimer() {
+    printf("Press ENTER when you finish the challenge...\n");
+    getchar(); // Wait for ENTER
+    printf("🎉 Challenge completed!\n");
+    return 5; // points for mini challenge
+}
+
+// Let user select challenge
+int selectChallenge() {
+    int choice;
+    char *challenges[] = {
+        "Drink 1 extra glass of water 💧",
+        "Do 5 squats before opening Instagram 🏋️‍♀️",
+        "Take a 1-minute meditation break 🧘‍♀️",
+        "Walk to the kitchen before grabbing a snack 🚶‍♀️",
+        "Go for a 5-minute walk 🚶‍♀️",
+        "Smile at yourself in the mirror 😄",
+        "Stretch your arms for 2 minutes 💪"
+    };
+
+    showChallengesList();
+    printf("Enter the number of the challenge you want to do (1-7): ");
+    scanf("%d", &choice);
+    while ((getchar()) != '\n');  // clear buffer
+
+    if(choice < 1 || choice > 7) {
+        printf("Invalid choice! Assigning a random challenge.\n");
+        choice = (rand() % 7) + 1;
+    }
+
+    printf("\n🎲 Your challenge: %s\n", challenges[choice - 1]);
+    return miniChallengeTimer();
+}
+
+// Restore challenge for missed day
+void showRestoreChallenge() {
+    printf("\n💥 Restore Challenge: Do 10 squats and drink a glass of water! 💧🏋️‍♀️\n");
+}
+
+int main() {
+    int water = 0, sleepHours = 0, steps = 0, exercise = 0;
+    char completed;
+    int streak = 0, points = 0, level = 1;
+
+    srand(time(0));
+
+    printf("🌱 Welcome to Your Gamified Healthy Habit Tracker!\n\n");
+
+    // Read previous streak
+    FILE *fp;
+    fp = fopen("streak.txt", "r");
+    if(fp != NULL) {
+        fscanf(fp, "%d", &streak);
+        fclose(fp);
+    } else streak = 0;
+
+    // Read previous points
+    fp = fopen("points.txt", "r");
+    if(fp != NULL) {
+        fscanf(fp, "%d", &points);
+        fclose(fp);
+    } else points = 0;
+
+    // Ask if daily habits completed
+    printf("Did you complete your daily habits today? (y/n): ");
+    scanf(" %c", &completed);
+    while ((getchar()) != '\n');  // clear buffer
+
+    if(completed == 'y' || completed == 'Y') {
+        // Input daily habits
+        printf("Enter today's water intake (liters): ");
+        scanf("%d", &water);
+        printf("Enter sleep hours: ");
+        scanf("%d", &sleepHours);
+        printf("Enter steps walked today: ");
+        scanf("%d", &steps);
+        printf("Enter exercise minutes: ");
+        scanf("%d", &exercise);
+        while ((getchar()) != '\n');  // clear buffer
+
+        // User selects challenge
+        points += selectChallenge();
+
+        streak++;          // increment streak
+        points += 10;      // points for daily habits
+    } else {
+        // Missed day
+        printf("\n⚠️ You missed your habits today.\n");
+        showRestoreChallenge();
+        char restore;
+        printf("Did you complete the restore challenge? (y/n): ");
+        scanf(" %c", &restore);
+        while ((getchar()) != '\n');  // clear buffer
+
+        if(restore == 'y' || restore == 'Y') {
+            streak = 1;
+            points += 5;  // bonus points
+            printf("✅ Streak restored! Keep going! 🌱\n");
+        } else {
+            streak = 0;
+            printf("❌ Streak broken. Start fresh tomorrow! 💪\n");
+        }
+        water = sleepHours = steps = exercise = 0; // missed day
+    }
+
+    // Level calculation
+    level = points / 50 + 1;
+
+    // Save streak
+    fp = fopen("streak.txt", "w");
+    if(fp != NULL) {
+        fprintf(fp, "%d", streak);
+        fclose(fp);
+    } else printf("Error saving streak!\n");
+
+    // Save points
+    fp = fopen("points.txt", "w");
+    if(fp != NULL) {
+        fprintf(fp, "%d", points);
+        fclose(fp);
+    } else printf("Error saving points!\n");
+
+    // Save daily habits if any
+    if(water || sleepHours || steps || exercise) {
+        fp = fopen("habits.txt", "a");
+        if(fp != NULL) {
+            fprintf(fp, "Water: %d L, Sleep: %d h, Steps: %d, Exercise: %d min\n",
+                    water, sleepHours, steps, exercise);
+            fclose(fp);
+        } else printf("Error saving habits!\n");
+    }
+
+    // Daily summary
+    printf("\n✅ Summary for today:\n");
+    printf("Water: %d L\n", water);
+    printf("Sleep: %d h\n", sleepHours);
+    printf("Steps: %d\n", steps);
+    printf("Exercise: %d min\n", exercise);
+    printf("🔥 Current Streak: %d days!\n", streak);
+    printf("🎯 Total Points: %d\n", points);
+    printf("⭐ Current Level: %d\n", level);
+
+    printf("\nKeep leveling up your healthy habits! 🚀\n");
+
+    return 0;
+}
