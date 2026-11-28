@@ -4,22 +4,22 @@
 
 A console-based C application that encourages daily wellness routines through selectable micro-challenges, completion tracking, and a point-based reward system.
 
-## Overview
+## 📌 Overview
 
 Implemented in `Health tracker`, this CLI program presents a curated list of daily health challenges, provides an interactive completion prompt, and awards points for each completed habit to reinforce consistency.
 
-## Key Features
+## ✨ Key Features
 
 - **Daily Micro-Challenges:** Includes 7 structured wellness tasks (hydration, physical movement, meditation, stretching).
 - **Interactive Completion Prompt:** Tracks challenge completion via `miniChallengeTimer()`.
 - **Point System:** Awards 5 points per completed challenge.
 
-## Repository Structure
+## 📁 Repository Structure
 
 - `Health tracker` — C source implementation
 - `LICENSE` — License file
 
-## Build & Run
+## ▶️ Build & Run
 
 ```bash
 gcc -x c "Health tracker" -o health_tracker
@@ -27,5 +27,5 @@ gcc -x c "Health tracker" -o health_tracker
 ```
 
 <p align="center">
-  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="260" alt="Gamified-Healthy-Habits-Tracker preview" />
+  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="220" alt="Gamified-Healthy-Habits-Tracker preview" />
 </p>
