@@ -1,18 +1,32 @@
 # 🎯 Gamified Healthy Habits Tracker
 
-**A console-based C program that turns daily wellness routines into interactive mini-challenges with points and rewards.**
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Gamification](https://img.shields.io/badge/Style-Gamified%20CLI-22C55E?style=for-the-badge)
+
+> *"Just one more scroll on Instagram..."* → **Tracker:** *"Do 5 squats first!"* 🏋️‍♀️💀
+
+<p align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="320" alt="Cat typing fast" />
+</p>
 
 ---
 
-## 🚀 Overview
+## 🚀 Detailed Project Overview
 
-Implemented in C (`Health tracker`), this application lets users pick daily mini-challenges (hydration, quick workouts, meditation, walking, and stretching), track completion with an interactive prompt, and earn points for building healthy habits.
+Implemented in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns everyday wellness into a fun, bite-sized game right inside the terminal. Instead of boring checklists, it challenges users with quick daily micro-habits, waits for them to complete the task with an interactive timer prompt, and rewards them with points to build long-term consistency.
 
-## ✨ Features
+## ✨ Key Features
 
-- 💧 **Daily Mini-Challenges** — 7 built-in wellness challenges (water intake, squats, 1-minute meditation, short walks, stretching)
-- ⏱️ **Interactive Completion Timer** — Press `ENTER` upon finishing a challenge
-- 🏆 **Points System** — Awards points (`+5` per mini-challenge) to encourage consistency
+- 💧 **7 Built-in Micro-Challenges**:
+  1. Drink 1 extra glass of water 💧
+  2. Do 5 squats before opening Instagram 🏋️‍♀️
+  3. Take a 1-minute meditation break 🧘‍♀️
+  4. Walk to the kitchen before grabbing a snack 🚶‍♀️
+  5. Go for a 5-minute walk 🚶‍♀️
+  6. Smile at yourself in the mirror 😄
+  7. Stretch your arms for 2 minutes 💪
+- ⏱️ **Interactive Completion Timer** — `miniChallengeTimer()` pauses until you press `ENTER` upon finishing.
+- 🏆 **Points & Motivation System** — Awards `+5` points per completed mini-challenge with celebratory feedback.
 
 ## 📁 Repository Contents
 
