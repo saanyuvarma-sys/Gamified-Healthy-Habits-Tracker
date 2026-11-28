@@ -1,4 +1,4 @@
-# Gamified Healthy Habits Tracker
+# 🎯 Gamified Healthy Habits Tracker
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
@@ -25,3 +25,7 @@ Implemented in `Health tracker`, this CLI program presents a curated list of dai
 gcc -x c "Health tracker" -o health_tracker
 ./health_tracker
 ```
+
+<p align="center">
+  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="260" alt="Gamified-Healthy-Habits-Tracker preview" />
+</p>
