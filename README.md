@@ -1,34 +1,33 @@
-# 🎯 Gamified Healthy Habits Tracker
+# 🎀 Gamified Healthy Habits Tracker ✨🍓
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Gamification](https://img.shields.io/badge/Style-Gamified%20CLI-22C55E?style=for-the-badge)
+![C](https://img.shields.io/badge/C-F472B6?style=for-the-badge&logo=c&logoColor=white)
+![Self Care](https://img.shields.io/badge/Self%20Care-Gamified%20CLI-FB7185?style=for-the-badge)
 
-> *"Just one more scroll on Instagram..."* → **Tracker:** *"Do 5 squats first!"* 🏋️‍♀️💀
+> *"Me trying to open Instagram... My C program: 'Bestie, drink water and do 5 squats first!'"* 💧🏋️‍♀️✨
 
 <p align="center">
-  <img src="https://api.memegen.link/images/two-buttons/Open_Instagram_immediately/Do_5_squats_for_5_points.png" width="320" alt="Cat typing fast" />
+  <img src="https://api.memegen.link/images/two-buttons/Scroll_Instagram_for_2_hours/Drink_water_and_earn_5_points.png" width="380" alt="Healthy habits meme" />
 </p>
 
 ---
 
-## 🚀 Detailed Project Overview
+## 🌸 About This Project
 
-Implemented in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns everyday wellness into a fun, bite-sized game right inside the terminal. Instead of boring checklists, it challenges users with quick daily micro-habits, waits for them to complete the task with an interactive timer prompt, and rewards them with points to build long-term consistency.
+Written in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns daily self-care into a cute mini-game right in your terminal! Pick a quick wellness challenge, complete it with the interactive timer prompt, and collect points for taking care of yourself. 💖
 
-## ✨ Key Features
+## ✨ Cute Daily Mini-Challenges
 
-- 💧 **7 Built-in Micro-Challenges**:
-  1. Drink 1 extra glass of water 💧
-  2. Do 5 squats before opening Instagram 🏋️‍♀️
-  3. Take a 1-minute meditation break 🧘‍♀️
-  4. Walk to the kitchen before grabbing a snack 🚶‍♀️
-  5. Go for a 5-minute walk 🚶‍♀️
-  6. Smile at yourself in the mirror 😄
-  7. Stretch your arms for 2 minutes 💪
-- ⏱️ **Interactive Completion Timer** — `miniChallengeTimer()` pauses until you press `ENTER` upon finishing.
-- 🏆 **Points & Motivation System** — Awards `+5` points per completed mini-challenge with celebratory feedback.
+- 💧 Drink 1 extra glass of water
+- 🏋️‍♀️ Do 5 squats before opening Instagram
+- 🧘‍♀️ Take a 1-minute meditation break
+- 🚶‍♀️ Walk to the kitchen before grabbing a snack
+- 🌿 Go for a 5-minute walk
+- 😄 Smile at yourself in the mirror
+- 💪 Stretch your arms for 2 minutes
 
-## 📁 Repository Contents
+*(+5 points every time you complete a challenge!)* 🏆
+
+## 📁 Files Inside
 
 - `Health tracker` — C source code
 - `LICENSE` — Repository license
