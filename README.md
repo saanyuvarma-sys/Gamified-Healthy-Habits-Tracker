@@ -1,5 +1,8 @@
 # 🎯 Gamified Healthy Habits Tracker 🌟
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 A console-based C application that encourages daily wellness routines through selectable micro-challenges, completion tracking, and a point-based reward system.
