@@ -1,7 +1,7 @@
-# 🎀 Gamified Healthy Habits Tracker ✨🍓
+# 🌿 Gamified Healthy Habits Tracker ✨🍓
 
-![C](https://img.shields.io/badge/C-F472B6?style=for-the-badge&logo=c&logoColor=white)
-![Self Care](https://img.shields.io/badge/Self%20Care-Gamified%20CLI-FB7185?style=for-the-badge)
+![C](https://img.shields.io/badge/C-0284C7?style=for-the-badge&logo=c&logoColor=white)
+![Self Care](https://img.shields.io/badge/Self%20Care-Gamified%20CLI-2563EB?style=for-the-badge)
 
 > *"Me trying to open Instagram... My C program: 'Bestie, drink water and do 5 squats first!'"* 💧🏋️‍♀️✨
 
@@ -11,9 +11,9 @@
 
 ---
 
-## 🌸 About This Project
+## 🌿 About This Project
 
-Written in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns daily self-care into a cute mini-game right in your terminal! Pick a quick wellness challenge, complete it with the interactive timer prompt, and collect points for taking care of yourself. 💖
+Written in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns daily self-care into a cute mini-game right in your terminal! Pick a quick wellness challenge, complete it with the interactive timer prompt, and collect points for taking care of yourself. ✨
 
 ## ✨ Cute Daily Mini-Challenges
 
