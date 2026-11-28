@@ -6,7 +6,7 @@
 > *"Just one more scroll on Instagram..."* → **Tracker:** *"Do 5 squats first!"* 🏋️‍♀️💀
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="320" alt="Cat typing fast" />
+  <img src="https://api.memegen.link/images/two-buttons/Open_Instagram_immediately/Do_5_squats_for_5_points.png" width="320" alt="Cat typing fast" />
 </p>
 
 ---
