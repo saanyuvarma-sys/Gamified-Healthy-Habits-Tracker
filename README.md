@@ -1,38 +1,25 @@
-# 🌸 Gamified Healthy Habits Tracker ✨🍓
+# Gamified Healthy Habits Tracker
 
-![C](https://img.shields.io/badge/C-F472B6?style=for-the-badge&logo=c&logoColor=white)
-![Self Care](https://img.shields.io/badge/Self%20Care-Gamified%20CLI-FB7185?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
-> *"Me trying to open Instagram... My C program: 'Bestie, drink water and do 5 squats first!'"* 💧🏋️‍♀️✨
+A console-based C application that encourages daily wellness routines through selectable micro-challenges, completion tracking, and a point-based reward system.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/MCEGrcYqJPsahh7XuT/giphy.gif" width="260" alt="Healthy habits meme" />
-</p>
+## Overview
 
----
+Implemented in `Health tracker`, this CLI program presents a curated list of daily health challenges, provides an interactive completion prompt, and awards points for each completed habit to reinforce consistency.
 
-## 🌸 About This Project
+## Key Features
 
-Written in C (`Health tracker`), **Gamified Healthy Habits Tracker** turns daily self-care into a cute mini-game right in your terminal! Pick a quick wellness challenge, complete it with the interactive timer prompt, and collect points for taking care of yourself. ✨
+- **Daily Micro-Challenges:** Includes 7 structured wellness tasks (hydration, physical movement, meditation, stretching).
+- **Interactive Completion Prompt:** Tracks challenge completion via `miniChallengeTimer()`.
+- **Point System:** Awards 5 points per completed challenge.
 
-## ✨ Cute Daily Mini-Challenges
+## Repository Structure
 
-- 💧 Drink 1 extra glass of water
-- 🏋️‍♀️ Do 5 squats before opening Instagram
-- 🧘‍♀️ Take a 1-minute meditation break
-- 🚶‍♀️ Walk to the kitchen before grabbing a snack
-- 🌸 Go for a 5-minute walk
-- 😄 Smile at yourself in the mirror
-- 💪 Stretch your arms for 2 minutes
+- `Health tracker` — C source implementation
+- `LICENSE` — License file
 
-*(+5 points every time you complete a challenge!)* 🏆
-
-## 📁 Files Inside
-
-- `Health tracker` — C source code
-- `LICENSE` — Repository license
-
-## ▶️ Compile & Run
+## Build & Run
 
 ```bash
 gcc -x c "Health tracker" -o health_tracker
