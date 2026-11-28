@@ -6,7 +6,7 @@
 > *"Me trying to open Instagram... My C program: 'Bestie, drink water and do 5 squats first!'"* 💧🏋️‍♀️✨
 
 <p align="center">
-  <img src="https://api.memegen.link/images/two-buttons/Scroll_Instagram_for_2_hours/Drink_water_and_earn_5_points.png" width="260" alt="Healthy habits meme" />
+  <img src="https://media.giphy.com/media/MCEGrcYqJPsahh7XuT/giphy.gif" width="260" alt="Healthy habits meme" />
 </p>
 
 ---
