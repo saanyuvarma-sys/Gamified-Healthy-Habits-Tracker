@@ -1,6 +1,6 @@
-# 🎯 Gamified Healthy Habits Tracker
+# 🎯 Gamified Healthy Habits Tracker 🌟
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 A console-based C application that encourages daily wellness routines through selectable micro-challenges, completion tracking, and a point-based reward system.
 
@@ -26,6 +26,8 @@ gcc -x c "Health tracker" -o health_tracker
 ./health_tracker
 ```
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="220" alt="Gamified-Healthy-Habits-Tracker preview" />
+  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="240" alt="Gamified-Healthy-Habits-Tracker preview" />
 </p>
